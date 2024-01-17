@@ -7,7 +7,7 @@ Cilj projekta je razvoj autonomnog vozila koje može samostalno upravljati, kori
 
 Implementacija sistema za autonomnu vožnju koje može bezbedno i efikasno upravljati vozilom.
 
-*Upravljačka ploča(:
+*Upravljačka ploča*:
 
 Korišćenje mikrokontrolera (MCU) tipa PIC24FJ64GAxx za upravljanje i kontrolu sistema.
 Podrška za komunikaciju putem UART, SPI i I2C interfejsa za povezivanje različitih komponenti.
