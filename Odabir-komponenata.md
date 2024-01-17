@@ -9,7 +9,7 @@ Izgled kućišta mikrokontolera dat je na slici ispod:
 
 **Otpornik**
 
-Potrebno nam je vise otpornika različitih vrijednosti.
+Potrebno nam je više otpornika različitih vrijednosti.
 - R1 otpornik vrijednosti 10 kOhms, na [linku](https://eu.mouser.com/ProductDetail/Ohmite/OU103KE?qs=Li%252BoUPsLEnty0Nq2OFpeuQ%3D%3D)
 - R2 otpornik vrijednosti 470 Ohms, na [linku](https://eu.mouser.com/ProductDetail/Ohmite/OU471KE?qs=Li%252BoUPsLEntzhuf24fT8xw%3D%3D)
 - R3, R4 otpornici vrijednosti 4.7 kOhms, na [linku](https://eu.mouser.com/ProductDetail/Ohmite/OU472KE?qs=Li%252BoUPsLEnti1WNgQSyE0g%3D%3D)
@@ -18,4 +18,14 @@ Prikaz otpornika na slici ispod
 
 ![otpornik1](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/647ac12d-ca9f-4988-bded-f7d74d89421b)
 
+**Kondenzator**
+
+Potrebno nam je više kondenzatora različitih vrijednosti i materijala.
+
+- Keramički kondenzatori C1,C2,C3  vrijednosti 0.1 uF na [linku](https://eu.mouser.com/ProductDetail/KEMET/C420C105K5R5TA91707200?qs=sGAEpiMZZMsh%252B1woXyUXj3SBo0A%252B%252Bn%252BHowspIfpHSPE%3D)
+- Keramički kondenzator C4, vrijednosti 10 uF na [linku](https://eu.mouser.com/ProductDetail/KEMET/C430C106M3R5TA?qs=QTajy0ParP4rZ57s5vE8xg%3D%3D)
+
+Prikaz kondenzatora na slici ispod
+
+![kondenzator](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/7dd32dfe-af67-47a1-9d7c-814206ce3a21)
 
