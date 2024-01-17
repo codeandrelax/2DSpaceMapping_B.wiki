@@ -16,5 +16,6 @@ Potrebno nam je vise otpornika različitih vrijednosti.
 
 Prikaz otpornika na slici ispod
 
-![otpornik](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/8ff6096d-c709-40f8-a80d-2f04e025e3a7)
+![otpornik1](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/647ac12d-ca9f-4988-bded-f7d74d89421b)
+
 
