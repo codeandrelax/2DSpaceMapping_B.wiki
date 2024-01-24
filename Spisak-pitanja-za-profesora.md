@@ -10,4 +10,6 @@
    - razmak izmedju poligona i komponenti
 * Da li treba da realizujemo kolo za napajanje?
 * Da li realizujemo edge konektor? 
+* Sta je sve potrebno da obavlja autic?
+* Koji lidar je potrebno koristiti?
     
