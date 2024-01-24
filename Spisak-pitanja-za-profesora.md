@@ -1,6 +1,7 @@
 * Koji tip komponenata treba da koristimo (smd ili through-hole)?
 * Koji tip mikrokontrolera? 
 * Koji WiFi modul?
+* Koji lidar koristimo?
 * Koliko slojeva treba da ima ploca?
 * Ogranicenja izrade ploce :
    - minimalan razmak izmedju komponenti
@@ -11,5 +12,5 @@
 * Da li treba da realizujemo kolo za napajanje?
 * Da li realizujemo edge konektor? 
 * Sta je sve potrebno da obavlja autic?
-* Koji lidar je potrebno koristiti?
+* Da li postoji ograničenje cijene?
     
