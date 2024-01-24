@@ -1,3 +1,4 @@
+* Sta je sve potrebno da obavlja autic?
 * Koji tip komponenata treba da koristimo (smd ili through-hole)?
 * Koji tip mikrokontrolera? 
 * Koji WiFi modul?
@@ -11,6 +12,5 @@
    - razmak izmedju poligona i komponenti
 * Da li treba da realizujemo kolo za napajanje?
 * Da li realizujemo edge konektor? 
-* Sta je sve potrebno da obavlja autic?
 * Da li postoji ograničenje cijene?
     
