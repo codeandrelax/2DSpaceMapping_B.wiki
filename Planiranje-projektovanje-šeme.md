@@ -1,3 +1,17 @@
+Da bismo ispunili zahtjeve za realizaciju projektnog zadatka potrebni su nam moduli sljedeći moduli: 
+* mikrokontroler
+* konektori za programiranje 
+* konektor za napajanje
+* WiFi modul 
+* pin header za Lidar 
+* I2C konektori za upravljačku ploču 
+* konektori za I2C
+* konektori za SPI
+
+Na sljedećoj slici je prikazan blok dijagram komponenata 
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/0c38cf39-4298-42f9-9213-d01340fa147b)
+
 Štampanu ploču ćemo realizovati u softverskom alatu **KiCad 7.0** dostupnom na [linku](https://www.kicad.org/download/).
 Za izradu projektong zadatka koristimo PIC24FJG4GA002-SP mikrokontroler, a datasheet istog je dostupan na [linku](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/39881e.pdf). Data komponenta se **ne** nalazi unutar softvera pa ju je potrebno importovati - dostupno na [linku](https://www.mouser.co.uk/ProductDetail/Microchip-Technology/PIC24FJ64GA002-I-SP?qs=V%2FyyTCAHA4ChMHX5BWhjEA%3D%3D).
 
