@@ -10,7 +10,10 @@ U datasheet-u se može naći preporučena osnovna šema ukoliko se izabere dati 
 Ako želimo da **onemogućimo** regulator spajamo DISVREG na VDD, a u tom slučaju je na VCAP/VDDCORE potrebno dovesti posebno napajanje sa nominalnih 2.5V. Opciono u ovom slučaju, moguće je i DISVREG i VCAP/VDDCORE spojiti na isti nominalni napon od 2.5V. Vidi datasheet (strana 215). Slika ispod:  
 ![VCAP-VDDCORE](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/8965e5f7-bf2b-432f-9898-3cb2cf1726ec)  
 
-Osnovna šema data je na sljedećoj slici: 
+Osnovna šema data je na sljedećoj slici:  
+ 
+![osnovna_sema](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/a6590d35-2627-429c-8d2f-82527fe69aa8)
+
 
 
 ## Dodavanje bloka za programiranje na šemu
