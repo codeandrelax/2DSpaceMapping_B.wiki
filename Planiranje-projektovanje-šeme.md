@@ -29,5 +29,6 @@ Nakon toga potrebno je na šemu dodati konektore za programiranje šeme. Koriste
 Što se tiče napajanja, za sada ideja je da se koristi postojeće napajanje sa vozila, pa je potrebno na šemi kreirati odgovarajuće konektore.  
 Za komunikaciju sa aplikacijom, koju je potrebno napraviti prema specifikaciji, koristi se wifi modul. Prema tome potrebno je odabrati odgovarajući wifi modul, dodati ga na šemu i spojiti. Najvjerovatnije komunikacija ide preko UART protokola (pinovi 15-RX i 16-TX), a treba voditi razmišljati i o izboru pakovanja komponente(SMT, THT).  
 Za komunikaciju sa lidarom koristi se također UART protokol, pa je potrebno pronaći preostali par pinova za UART i izvesti pinove na šemi koji će služiti za komunikaciju sa lidarom.  
-Preostaje još da se zadovolje specifikacije zadatka u pogledu interfejsa prema vani, dakle treba na šemi izvući još jedan par pinova I2C komunikacije, te SPI interfejs. 
-  
+Preostaje još da se zadovolje specifikacije zadatka u pogledu interfejsa prema vani, dakle treba na šemi izvući još jedan par pinova I2C komunikacije, te SPI interfejs.  
+
+Potrebno je isplanirati dimenzije i konačan izgled pločice, ali ti podaci još uvijek nisu poznati. 
