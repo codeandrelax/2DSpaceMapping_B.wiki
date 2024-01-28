@@ -5,5 +5,13 @@ U datasheet-u se može naći preporučena osnovna šema ukoliko se izabere dati 
 ![minimalna_konfiguracija](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/2ea43cea-b871-41c4-8dc4-a841f1b7e362)
 
 Dakle neophodno je koristiti sprežne kondenzatore između pinove VDD i VSS vrijednosti 0.1uF. Što se tiče šeme to je za sada sve što nam je bitno, ali za kasnije projektovanje biće bitno referencirati se na datasheet da bi se izabrao pravi tip kondenzatora, kao i minimalna daljina postavljanja pinova u odnosu na pinove mikrokontrolera.  
-Dalje imamo dva otpornika jedan vrijednosti  i kondenzator povezani na MCLR pin. MCLR pin ima dvije funkcije, koristi se pri programiranju i pri resetovanju mikrokontrolera. Detaljnije o tome kada budemo govorili o Dodavanju pinova za programiranje na šemu.  
+Dalje imamo dva otpornika jedan vrijednosti  i kondenzator povezani na MCLR pin. MCLR pin ima dvije funkcije, koristi se pri programiranju i pri resetovanju mikrokontrolera. Detaljnije o tome kada budemo govorili o Dodavanju pinova za programiranje na šemu. 
+
+## Dodavanje bloka za programiranje na šemu`# ### `
+
+## Dodavanje WiFi modula na šemu
+
+## Dodavanje bloka za napajanje na šemu
+
+## Dodavanje bloka interfejsa za eksternu komunikaciju na šemu
    
