@@ -8,7 +8,9 @@ U datasheet-u se može naći preporučena osnovna šema ukoliko se izabere dati 
 -Dalje imamo dva otpornika jedan vrijednosti 10kΩ i drugi od 100Ω do 470Ω, te kondenzator od 0.1uF povezani na MCLR pin i na odgovarajući način na napajanje i na masu. MCLR pin ima dvije funkcije, koristi se pri programiranju i pri resetovanju mikrokontrolera. Detaljnije o tome kada budemo govorili o [dodavanju bloka za programiranje na šemu](#dodavanje-bloka-za-programiranje-na-šemu).  
 -Ono što je još ostalo za kao dio osnovne konfiguracije šeme jeste spajanje pinova DISVREG (u slučaju našeg mikrokontrolera), te pina VCAP/VDDCORE. Ovi pinovi služe za omogućenje odnosno onemogućenje naponskog regulatora. Ukoliko želimo da naponski regulator bude **omogućen** potrebno je DISVREG spojiti na GND, a u tom slučaju VCAP/VDDCORE se spaja preko low-ESR(<5Ω) keramičkog kondenzatora od 10uF na GND.  
 Ako želimo da **onemogućimo** regulator spajamo DISVREG na VDD, a u tom slučaju je na VCAP/VDDCORE potrebno dovesti posebno napajanje sa nominalnih 2.5V. Opciono u ovom slučaju, moguće je i DISVREG i VCAP/VDDCORE spojiti na isti nominalni napon od 2.5V. Vidi datasheet (strana 215). Slika ispod:  
-![VCAP-VDDCORE](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/8965e5f7-bf2b-432f-9898-3cb2cf1726ec)
+![VCAP-VDDCORE](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/8965e5f7-bf2b-432f-9898-3cb2cf1726ec)  
+
+Osnovna šema data je na sljedećoj slici: 
 
 
 ## Dodavanje bloka za programiranje na šemu
@@ -18,4 +20,6 @@ Ako želimo da **onemogućimo** regulator spajamo DISVREG na VDD, a u tom sluča
 ## Dodavanje bloka za napajanje na šemu
 
 ## Dodavanje bloka interfejsa za eksternu komunikaciju na šemu
+
+## Dodavanje edge connectora na šemu
    
