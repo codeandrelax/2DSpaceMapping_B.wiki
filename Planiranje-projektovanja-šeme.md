@@ -14,7 +14,7 @@ Na sljedećoj slici je prikazan blok dijagram komponenata
 
 Štampanu ploču ćemo realizovati u softverskom alatu **KiCad 7.0** dostupnom na [linku](https://www.kicad.org/download/).  
 Prije samog projektovanja štampane ploče potrebno je također i KiCad-u nacrtati šemu sa svim potrebnim komponentama, vezama i konektorima.  
-Prijeglo je da se za izradu projektong zadatka koristimo PIC24FJG4GA002-SP mikrokontroler, a datasheet istog je dostupan na [linku](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/39881e.pdf). Data komponenta se **ne** nalazi unutar softvera pa ju je potrebno importovati - dostupno na [linku](https://www.mouser.co.uk/ProductDetail/Microchip-Technology/PIC24FJ64GA002-I-SP?qs=V%2FyyTCAHA4ChMHX5BWhjEA%3D%3D).
+Prijedlog je da se za izradu projektong zadatka koristimo PIC24FJG4GA002-SP mikrokontroler, a datasheet istog je dostupan na [linku](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/39881e.pdf). Data komponenta se **ne** nalazi unutar softvera pa ju je potrebno importovati - dostupno na [linku](https://www.mouser.co.uk/ProductDetail/Microchip-Technology/PIC24FJ64GA002-I-SP?qs=V%2FyyTCAHA4ChMHX5BWhjEA%3D%3D).
 
 Mikrokontroler se sastoji od 28 pinova, a potrebno je obratiti pažnju na minimalan skup pinova koji obavezno treba da budu povezani:
 * Svi pinovi VDD i VSS (pinovi za napajanje), kao i AVDD i AVSS (ako ih mikrokontroler posjeduje)
