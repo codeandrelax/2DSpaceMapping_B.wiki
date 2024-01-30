@@ -20,6 +20,36 @@ Osnovna šema data je na sljedećoj slici:
 
 ## Dodavanje WiFi modula na šemu
 
+![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/3edde614-ac8e-450b-8109-f3fca4b33dda)
+Za uspostavljanje wiFi komunikacije potrebno je koristiti wiFi modul WRL-17146, prikazan na slici iznad. Osnovna komponenta ovog modula je mikrokontroler ESP8266.
+Neke od osnovnih osobina ovog modula su:
+- L106 32-bitni mikrokontroler sa radnim taktom od 80 MHz.
+- Ugradjena radna memorija, 64 KB instrukcijskog RAM-a i 96 KB RAM-a za podatke, te je podržano i do 4 MB eksterne fleš memorije.
+- Podržava 802.11 b/g/n standarde bežične komunikacije
+- Radna voltaža modula je obično izmedju 3.3V i 3.6V, što ga čini kompatibilnim sa većinom mikrokontrolera.
+- Podržava I2C, SPI, UART, PWM i druge komunikacijske protokole.
+- Niz GPIO pinova koji omogućavaju povezivanje sa drugim senzorima, aktuatorima itd. 
+- Optimizovan za nisku potrošnju energije, čime se olakšava rad sa baterijama i uredjajima sa ograničenim izvorima energije.
+
+** Pinovi za povezivanje WRL-17146**
+
+Prilikom povezivanja ovog modula potrebno je na odgovarajući način spojiti 6 pinova, prikazanih na slici ispod.
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/134a79f5-750c-44e2-92ba-6f8489039709)
+
+  1.GND - pin za uzemljenje
+  2.TXO - linija za slanje podataka pomoću UART-a
+  3.GPIO2 - pin opšte namjene, broj 2
+  4.CHPD - linija za omogućenje/onemogućenje modula
+  5.GPIO1 - pin opšte namjene, broj 1
+  6.RST - linija za resetovanje modula
+  7.RX0 - linija za primanje podataka pomoću UART-a
+  8.VCC - linija za napanje, obično od 3.3V
+
+** Spajanje modula WRL-17146**
+
+
+
 ## Dodavanje bloka za napajanje na šemu
 
 ## Dodavanje bloka interfejsa za eksternu komunikaciju na šemu
