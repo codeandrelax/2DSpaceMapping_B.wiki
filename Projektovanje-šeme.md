@@ -16,17 +16,6 @@ Osnovna šema data je na sljedećoj slici:
 
 
 
-## Dodavanje bloka za programiranje na šemu
-
-Blok za programiranje podrazumijeva postavljanje odgovarajućih konektora na šemu predviđenih za programiranje mikrokontrolera. Za programiranje ćemo koristiti alat pod nazivom PICkit3. Njegov izgled je dat na sljedećoj slici: 
-![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/cff2bae6-0c7e-4610-a44a-b554880a33df)  
-
-Kao što se vidi sa slike za korištenje ovog alata neophodno je obezbijediti konektore za 5 pinova. MCLR pin je pin 1 kontrolera, a i na PICkit3 je označen sa 1. Pošto se MCLR pin može koristiti i za programiranje i za resetovanje, u slučaju kada ga koristimo za programiranje potrebno je odvojiti kondenzator C1 od ostatka šeme i za to se koristi jumper, kao što smo već vidjeli na šemi sa slike 3. Sljedeća dva pina su napajanje i masa i njih spajamo standardno na Vdd odnosno na GND. 
-Nakon toga slijede pinovi 4 PGD i 5 PGC. To su pinovi koji koristeći ICSP protokol služe konkretno za samo programiranje. Ono o čemu treba voditi računa jeste da konektori za ove pinove budu što bliže odgovarajućim pinovima mikrokontrolera. U datasheet-u se još navodi da pul-ap otpornici, diode u serijskoj vezi i kondenzatori nisu prepopučeni, jer mogu da ometaju komunikaciju između mikrokontrolera i uređaja. 
-Šema nakon dodavanja konektora za PICkit3 i povezivanja sa mikrokontrolerom izgleda kao na slici:  
-
-![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/8a852b6a-6cf7-4d3c-99f1-047adb5d4f40)
-
 ## Dodavanje WiFi modula na šemu
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/3edde614-ac8e-450b-8109-f3fca4b33dda)
@@ -62,6 +51,17 @@ Povezivanje wiFi modula WRL-17146 sa mikrokontrolerom prikazano je na sljedećoj
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/0138a644-7543-46e8-8f2d-ff2a22295394)
 
+
+## Dodavanje bloka za programiranje na šemu
+
+Blok za programiranje podrazumijeva postavljanje odgovarajućih konektora na šemu predviđenih za programiranje mikrokontrolera. Za programiranje ćemo koristiti alat pod nazivom PICkit3. Njegov izgled je dat na sljedećoj slici: 
+![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/cff2bae6-0c7e-4610-a44a-b554880a33df)  
+
+Kao što se vidi sa slike za korištenje ovog alata neophodno je obezbijediti konektore za 5 pinova. MCLR pin je pin 1 kontrolera, a i na PICkit3 je označen sa 1. Pošto se MCLR pin može koristiti i za programiranje i za resetovanje, u slučaju kada ga koristimo za programiranje potrebno je odvojiti kondenzator C1 od ostatka šeme i za to se koristi jumper, kao što smo već vidjeli na šemi sa slike 3. Sljedeća dva pina su napajanje i masa i njih spajamo standardno na Vdd odnosno na GND. 
+Nakon toga slijede pinovi 4 PGD i 5 PGC. To su pinovi koji koristeći ICSP protokol služe konkretno za samo programiranje. Ono o čemu treba voditi računa jeste da konektori za ove pinove budu što bliže odgovarajućim pinovima mikrokontrolera. U datasheet-u se još navodi da pul-ap otpornici, diode u serijskoj vezi i kondenzatori nisu prepopučeni, jer mogu da ometaju komunikaciju između mikrokontrolera i uređaja. 
+Šema nakon dodavanja konektora za PICkit3 i povezivanja sa mikrokontrolerom izgleda kao na slici:  
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/8a852b6a-6cf7-4d3c-99f1-047adb5d4f40)
 
 
 ## Dodavanje bloka za napajanje na šemu
