@@ -32,7 +32,7 @@ Neke od osnovnih osobina ovog modula su:
 - Niz GPIO pinova koji omogućavaju povezivanje sa drugim senzorima, aktuatorima itd. 
 - Optimizovan za nisku potrošnju energije, čime se olakšava rad sa baterijama i uredjajima sa ograničenim izvorima energije.
 
-** Pinovi za povezivanje WRL-17146 **
+**Pinovi za povezivanje WRL-17146**
 
 Prilikom povezivanja ovog modula potrebno je na odgovarajući način spojiti 6 pinova, prikazanih na slici ispod.
 
@@ -54,7 +54,7 @@ Prilikom povezivanja ovog modula potrebno je na odgovarajući način spojiti 6 p
 
   8.VCC - linija za napanje, obično od 3.3V
 
-** Poveyivanje modula WRL-17146 sa mikrokontrolerom **
+**Povezivanje modula WRL-17146 sa mikrokontrolerom**
 
 Povezivanje wiFi modula WRL-17146 sa mikrokontrolerom je na sljedećoj slici.
 
