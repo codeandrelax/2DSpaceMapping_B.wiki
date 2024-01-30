@@ -38,11 +38,9 @@ Prilikom povezivanja ovog modula potrebno je na odgovarajući način spojiti 6 p
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/134a79f5-750c-44e2-92ba-6f8489039709)
 
-  1.GND - pin za uzemljenje
-
-  2.TXO - linija za slanje podataka pomoću UART-a
-
-  3.GPIO2 - pin opšte namjene, broj 2
+  1.GND - pin za uzemljenje\n
+  2.TXO - linija za slanje podataka pomoću UART-a\n
+  3.GPIO2 - pin opšte namjene, broj 2\n
 
   4.CHPD - linija za omogućenje/onemogućenje modula
 
@@ -56,7 +54,7 @@ Prilikom povezivanja ovog modula potrebno je na odgovarajući način spojiti 6 p
 
 **Povezivanje modula WRL-17146 sa mikrokontrolerom**
 
-Povezivanje wiFi modula WRL-17146 sa mikrokontrolerom je na sljedećoj slici.
+Povezivanje wiFi modula WRL-17146 sa mikrokontrolerom prikazano je na sljedećoj slici.
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/0138a644-7543-46e8-8f2d-ff2a22295394)
 
