@@ -29,3 +29,9 @@ Prikaz kondenzatora na slici ispod
 
 ![kondenzator](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/7dd32dfe-af67-47a1-9d7c-814206ce3a21)
 
+**WiFi modul**
+
+Da bi uspostavili wiFi komunikaciju potrebno je na PCB pločici dodati i odgovarajući wiFi modul. Korišten je WRL-17146, koji je dostupan [linku](https://eu.mouser.com/ProductDetail/SparkFun/WRL-17146?qs=DPoM0jnrROXqYUXDsg9bzA%3D%3D)
+Njegov prikaz dat je na slici ispod.
+![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/2d5d2ad6-affa-409d-a52a-9c67795e5996)
+
