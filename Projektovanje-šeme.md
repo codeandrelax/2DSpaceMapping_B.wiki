@@ -47,9 +47,9 @@ Prilikom povezivanja ovog modula potrebno je na odgovarajući način spojiti 6 p
 
 **Povezivanje modula WRL-17146 sa mikrokontrolerom**
 
-Povezivanje wiFi modula WRL-17146 sa mikrokontrolerom prikazano je na sljedećoj slici.
+Povezivanje wiFi modula WRL-17146 sa mikrokontrolerom prikazano je na sljedećoj slici. Prilikom povezivanja potrebno je dodati i bypass kondenzator od 100 nF. Reset i enable signal smo pomoću pull up otpornika od 10kOhm povezali na napajanje od 3.3V . Ukoliko je prekidač zatvoren reset signal se povezuje na masu, te se modul resetuje.
 
-![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/0138a644-7543-46e8-8f2d-ff2a22295394)
+![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/eaa860ca-3cb0-48bb-88b6-ce01e0a7a462)
 
 
 ## Dodavanje bloka za programiranje na šemu
@@ -67,6 +67,25 @@ Nakon toga slijede pinovi 4 PGD i 5 PGC. To su pinovi koji koristeći ICSP proto
 ## Dodavanje bloka za napajanje na šemu
 
 ## Dodavanje bloka interfejsa za eksternu komunikaciju na šemu
+
+Dodavanje interfejsa za eksternu komunikaciju prikazano je na slici na slici ispod.  
+![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/d58d266e-553f-48d2-9d48-0aa800ff4c58)  
+Od interfejsa za komunikaciju spoljnim komponentama koristićemo SPI, UART i I2C komunikacione interfejse.  
+**SPI**  
+SPI (Serial Peripheral Interface) je serijski komunikacioni interfejs koji se često koristi za povezivanje mikrokontrolera sa perifernim uređajima, kao što su senzori, ekranu, memorijski čipovi itd. Ovaj interfejs je široko korišćen zbog svoje jednostavnosti i brzine.
+SPI ima četiri linije za komunikaciju, a to su:  
+1. SDI(Serial Data In) - serijska linija za primanje podataka koja je povezana na pin broj 26 mikrokontrolera.  
+2. SDO(Serial Data Out) - serijska linija za slanje podataka koja je povezana na pin broj 25 mikrokontrolera.  
+3. SCK(Serial Clock) - takt impuls koji je povezan na pin 24 mikrokontrolera.  
+4. SS(Slave Select) - signal za selektovanje slave uredjaja (ukoliko ih ima više), koji je povezan na pin 23 mikrokontrolera.  
+**UART**  
+UART (Universal Asynchronous Receiver/Transmitter) je komunikacioni interfejs koji omogućava serijsku asinhronu komunikaciju između uređaja. Asinhrona komunikacija znači da podaci nisu sinhronizovani pomoću zajedničkog clock signala, već se koriste start i stop biti kako bi  označili početak i kraj svakog bajta podataka.Za komunikaciju se koriste dvije fizičke linije:  
+1. TX(Transmit) - linija za slanje podataka koja se sa mikrokontrolerom povezuje pomoću pina broj 22.  
+2. RX(Receive) - linija za primanje podataka koja se sa mikrokontrolerom povezuje pomoću pina broj 21.  
+**I2C**  
+I2C (Inter-Integrated Circuit) je serijski komunikacioni interfejs koji omogućava sinhronu serijsku komunikaciju između više uređaja koristeći minimalan broj žica. Koristi dvije linije za komunikaciju:  
+1. SDA(Serial Data Line) - linija za prevos podataka koja je povezana na pin broj 18 mikrokontrolera.  
+2. SCL(Serial Clock) - linija za prenos takta koja je povezana na pin broj 17 mikrokontrolera.   
 
 ## Dodavanje edge connectora na šemu
    
