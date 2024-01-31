@@ -88,7 +88,7 @@ UART (Universal Asynchronous Receiver/Transmitter) je komunikacioni interfejs ko
 I2C (Inter-Integrated Circuit) je serijski komunikacioni interfejs koji omogućava sinhronu serijsku komunikaciju između više uređaja koristeći minimalan broj žica. Koristi dvije linije za komunikaciju:  
 1. SDA(Serial Data Line) - linija za prevos podataka koja je povezana na pin broj 18 mikrokontrolera.  
 2. SCL(Serial Clock) - linija za prenos takta koja je povezana na pin broj 17 mikrokontrolera.  
-Da bi komunikacija bila ispravna potrebno je na svaku od linija za komunikaciju dodati i pull up otpornik od 4.7kOhm. 
+Da bi komunikacija bila ispravna potrebno je na svaku od linija za komunikaciju dodati i pull up otpornik od 4.7kOhm.
 
 ## Dodavanje edge connectora na šemu
    
