@@ -66,6 +66,15 @@ Nakon toga slijede pinovi 4 PGD i 5 PGC. To su pinovi koji koristeći ICSP proto
 
 ## Dodavanje bloka za napajanje na šemu
 
+Blok za napajanje za sada nećemo projektovati, već ćemo koristiti napajanje od 3.3V koje možemo povezati preko već postojeće pločice iz joy-it kita. Za komunikaciju sa tom pločicom projektovali smo edge connector, pa u suštini napajanje dobijamo preko edge connector-a. Napajanje od 3.3V zadovoljava potrebe našeg mikrokontrolera, kao i wifi modula, te PICkit3 alata koji ćemo koristiti za programiranje. 
+
+## Dodavanje edge connectora na šemu
+
+Edge connector smo projektovali da bismo mogli komunicirati direktno sa već postojećom pločicom na vozilu. Više informacija o samom edge connetor može se naći na našoj wiki stranici Projektovanje otiska i footrprint-a za edge connector. Kao što smo rekli u poglavlju 4, napajanje ćemo uzimati sa postojeće pločice preko edge connector-a. To se može vidjeti sa sljedeće slike, gdje smo ažurirali šemu dodavanjame edge connector-a:  
+![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/68edb453-d703-4722-8a6c-9624a7d85659)
+
+Osim samog napajanja, edge connector nam je bitna za komunikaciju preko I2C protokola, kojim ćemo upravljati kretanjem vozila. Na vozilu postoje dva točka sa motorima, koji se direktno upravljaju I2C protokolom, kao što je objašnjeno na wiki stranici **Izučavanje dobijene štampane pločice**. 
+
 ## Dodavanje bloka interfejsa za eksternu komunikaciju na šemu
 
 Dodavanje interfejsa za eksternu komunikaciju prikazano je na slici na slici ispod.  
@@ -90,5 +99,5 @@ I2C (Inter-Integrated Circuit) je serijski komunikacioni interfejs koji omoguća
 2. SCL(Serial Clock) - linija za prenos takta koja je povezana na pin broj 17 mikrokontrolera.  
 Da bi komunikacija bila ispravna potrebno je na svaku od linija za komunikaciju dodati i pull up otpornik od 4.7kOhm.
 
-## Dodavanje edge connectora na šemu
+
    
