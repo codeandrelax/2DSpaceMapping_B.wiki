@@ -1,5 +1,5 @@
 Kao što je već rečeno na wiki stranici stranici Planiranje projektovanja šeme, postoji nekoliko faza projektovanja. Prva faza je izbor mikrokontrolera koji zadovoljava specifikacije i dalje projektovanje ide u zavisnosti od njega. Izabran je mikrokontroler PIC24FJG4GA002 i njegov datasheet je na [linku](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/39881e.pdf).  
-Izgled projektovane šeme koja odgovara zahtjevima projekta, spremne za rutiranje i fabrikaciju prikazan je na slici ispod.
+Izgled projektovane šeme koja odgovara zahtjevima projekta, spremne za rutiranje i izradu PCB pločice dat je slici ispod.
 
 ![viber_image_2024-01-31_13-06-55-522](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/eea813ea-de78-49f0-b9a4-45294397bd51)
  
