@@ -77,15 +77,18 @@ SPI ima četiri linije za komunikaciju, a to su:
 1. SDI(Serial Data In) - serijska linija za primanje podataka koja je povezana na pin broj 26 mikrokontrolera.  
 2. SDO(Serial Data Out) - serijska linija za slanje podataka koja je povezana na pin broj 25 mikrokontrolera.  
 3. SCK(Serial Clock) - takt impuls koji je povezan na pin 24 mikrokontrolera.  
-4. SS(Slave Select) - signal za selektovanje slave uredjaja (ukoliko ih ima više), koji je povezan na pin 23 mikrokontrolera.  
+4. SS(Slave Select) - signal za selektovanje slave uredjaja (ukoliko ih ima više), koji je povezan na pin 23 mikrokontrolera.
+
 **UART**  
 UART (Universal Asynchronous Receiver/Transmitter) je komunikacioni interfejs koji omogućava serijsku asinhronu komunikaciju između uređaja. Asinhrona komunikacija znači da podaci nisu sinhronizovani pomoću zajedničkog clock signala, već se koriste start i stop biti kako bi  označili početak i kraj svakog bajta podataka.Za komunikaciju se koriste dvije fizičke linije:  
 1. TX(Transmit) - linija za slanje podataka koja se sa mikrokontrolerom povezuje pomoću pina broj 22.  
-2. RX(Receive) - linija za primanje podataka koja se sa mikrokontrolerom povezuje pomoću pina broj 21.  
+2. RX(Receive) - linija za primanje podataka koja se sa mikrokontrolerom povezuje pomoću pina broj 21.
+
 **I2C**  
 I2C (Inter-Integrated Circuit) je serijski komunikacioni interfejs koji omogućava sinhronu serijsku komunikaciju između više uređaja koristeći minimalan broj žica. Koristi dvije linije za komunikaciju:  
 1. SDA(Serial Data Line) - linija za prevos podataka koja je povezana na pin broj 18 mikrokontrolera.  
-2. SCL(Serial Clock) - linija za prenos takta koja je povezana na pin broj 17 mikrokontrolera.   
+2. SCL(Serial Clock) - linija za prenos takta koja je povezana na pin broj 17 mikrokontrolera.  
+Da bi komunikacija bila ispravna potrebno je na svaku od linija za komunikaciju dodati i pull up otpornik od 4.7kOhm. 
 
 ## Dodavanje edge connectora na šemu
    
