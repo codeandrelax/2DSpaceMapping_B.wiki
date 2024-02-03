@@ -10,9 +10,9 @@ Izgled kućišta mikrokontolera dat je na slici ispod:
 ## Otpornik
 
 Potrebno nam je više SMD otpornika različitih vrijednosti.
-- R1 otpornik vrijednosti 10 kOhms, na [linku](https://eu.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/352210KJT?qs=ojKcPFmCWSX5xogi%252B4iu2A%3D%3D)
-- R2 otpornik vrijednosti 470 Ohms, na [linku](https://eu.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/3521470RFT?qs=IXkKOuu5vnEY%252BTZ1zFEcqQ%3D%3D)
-- R3, R4 otpornici vrijednosti 4.7 kOhms, na [linku](https://eu.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/CRGP2512F4K7?qs=wUXugUrL1qyjkhd5xm375g%3D%3D)
+- 3 otpornika vrijednosti 10 kOhms, na [linku](https://eu.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/352210KJT?qs=ojKcPFmCWSX5xogi%252B4iu2A%3D%3D)
+- 1 otpornik vrijednosti 470 Ohms, na [linku](https://eu.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/3521470RFT?qs=IXkKOuu5vnEY%252BTZ1zFEcqQ%3D%3D)
+- 4 otpornika vrijednosti 4.7 kOhms, na [linku](https://eu.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/CRGP2512F4K7?qs=wUXugUrL1qyjkhd5xm375g%3D%3D)
 
 Prikaz otpornika na slici ispod
 
@@ -22,8 +22,8 @@ Prikaz otpornika na slici ispod
 
 Potrebno nam je više SMD kondenzatora različitih vrijednosti i materijala.
 
-- Keramički kondenzatori C1,C2,C3  vrijednosti 0.1 uF na [linku](https://eu.mouser.com/ProductDetail/KEMET/C1812C104KDRAC7210?qs=oaNt%252BxGPK2vkMHvWuyreJA%3D%3D)
-- Keramički kondenzator C4, vrijednosti 10 uF na [linku](https://eu.mouser.com/ProductDetail/KEMET/C1812C106K3RACAUTO?qs=axzvp2Rdp5%2FYj0sITvAtmA%3D%3D)
+- 4 keramička kondenzatora vrijednosti 0.1 uF na [linku](https://eu.mouser.com/ProductDetail/KEMET/C1812C104KDRAC7210?qs=oaNt%252BxGPK2vkMHvWuyreJA%3D%3D)
+- 1 keramički kondenzator vrijednosti 10 uF na [linku](https://eu.mouser.com/ProductDetail/KEMET/C1812C106K3RACAUTO?qs=axzvp2Rdp5%2FYj0sITvAtmA%3D%3D)
 
 Prikaz kondenzatora na slici ispod
 
@@ -37,16 +37,13 @@ Njegov prikaz dat je na slici ispod.
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/2d5d2ad6-affa-409d-a52a-9c67795e5996)
 
-Takođe, potreban nam je i konektor za isti dostupan na [linku](https://eu.mouser.com/ProductDetail/Molex/79107-7003?qs=sGAEpiMZZMvlX3nhDDO4ANPwoWsqfxc4JZY531pGQ3I%3D).
-
-![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/48926860-519c-47eb-bf13-3447a114d3dc)
 
 ## Konketori 
 12 konektora za spajanje dostupnih na [linku](https://eu.mouser.com/ProductDetail/Chip-Quik/HDR100IMP40M-G-V-TH?qs=Wj%2FVkw3K%252BMBASWNGaQOKpg%3D%3D)
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/7d31a245-0d61-40cf-a5f5-dc1ce8fea592)
 
-Headers & Wire Housings TANDEM SPRING SHUNT dostupan na [linku](https://eu.mouser.com/ProductDetail/TE-Connectivity/530153-2?qs=ZDXmSm13591aaDbZi3by6A%3D%3D) 
+Dzamper dostupan na [linku](https://eu.mouser.com/ProductDetail/TE-Connectivity/530153-2?qs=ZDXmSm13591aaDbZi3by6A%3D%3D) 
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/081fb588-9112-4790-8c37-324d7b859214)
 
