@@ -22,8 +22,8 @@ Prikaz otpornika na slici ispod
 
 Potrebno nam je više SMD kondenzatora različitih vrijednosti i materijala.
 
-- Keramički kondenzatori C1,C2,C3  vrijednosti 0.1 uF na [linku](https://eu.mouser.com/ProductDetail/KEMET/CAN21C104JAGACTU?qs=7MVldsJ5Uaz%2FqaqFep23Iw%3D%3D)
-- Keramički kondenzator C4, vrijednosti 10 uF na [linku](https://eu.mouser.com/ProductDetail/KEMET/C1206C106K4PACTU?qs=sGAEpiMZZMt7gvpyg0xT8qQpagvhxniKJ38%2FVUEljUk%3D)
+- Keramički kondenzatori C1,C2,C3  vrijednosti 0.1 uF na [linku](https://eu.mouser.com/ProductDetail/KEMET/C1812C104KDRAC7210?qs=oaNt%252BxGPK2vkMHvWuyreJA%3D%3D)
+- Keramički kondenzator C4, vrijednosti 10 uF na [linku](https://eu.mouser.com/ProductDetail/KEMET/C1812C106K3RACAUTO?qs=axzvp2Rdp5%2FYj0sITvAtmA%3D%3D)
 
 Prikaz kondenzatora na slici ispod
 
