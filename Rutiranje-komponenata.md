@@ -3,17 +3,24 @@ Za rutiranje korištene su debljine linije za povezivanje od 0.254mm, te 0.5mm z
 * Layout  
   Prednja strana  
 
-  ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/3bb24229-8b67-4b08-92db-80bd839c3b21)  
+  
+  ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/9a9284d1-7b1d-4066-9272-9ef7b4c45552)
+  
 
   Zadnja strana  
 
-  ![back_cu](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/6e51d18d-6f20-47ca-a177-1033e38a085d)
+  
+  ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/afc95218-187c-423a-9530-849f2b4b1ddf)
+
 
 * 3D model
   Prednja strana  
 
-  ![3d_model](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/4429c304-3d05-4c8f-8538-2fbbc5953749)
+  
+  ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/608cf0e8-0053-4e18-adda-bb6d2d2b9325)
+
 
 Zadnja strana  
 
- ![3d_model2](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/8a7f46ab-b6f3-4677-9ab6-3f6122012498)
+ 
+  ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/c20e1d82-4c65-422e-8731-4d2e7b7803da)
