@@ -10,9 +10,9 @@ Izgled kućišta mikrokontolera dat je na slici ispod:
 ## Otpornik
 
 Potrebno nam je više SMD otpornika različitih vrijednosti.
-- 3 otpornika vrijednosti 10 kOhms, na [linku](https://eu.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/352210KJT?qs=ojKcPFmCWSX5xogi%252B4iu2A%3D%3D)
-- 1 otpornik vrijednosti 470 Ohms, na [linku](https://eu.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/3521470RFT?qs=IXkKOuu5vnEY%252BTZ1zFEcqQ%3D%3D)
-- 4 otpornika vrijednosti 4.7 kOhms, na [linku](https://eu.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/CRGP2512F4K7?qs=wUXugUrL1qyjkhd5xm375g%3D%3D)
+- 3 otpornika vrijednosti 10 kOhms, na [linku](https://eu.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/2176093-5?qs=IXkKOuu5vnGmitm8Iek5Bw%3D%3D)
+- 1 otpornik vrijednosti 470 Ohms, na [linku](https://eu.mouser.com/ProductDetail/Panasonic/ERA-6VEB4700V?qs=rI7uf1IzohTT0%252B8PKoX9XQ%3D%3D)
+- 4 otpornika vrijednosti 4.7 kOhms, na [linku](https://eu.mouser.com/ProductDetail/Panasonic/ERA-6AED472V?qs=sGAEpiMZZMtlubZbdhIBINE5Vwz7C5t%2FD0UkB32ORb8%3D)
 
 Prikaz otpornika na slici ispod
 
