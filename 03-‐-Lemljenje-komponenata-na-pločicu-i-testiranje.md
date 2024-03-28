@@ -1,7 +1,22 @@
-- Prikaz pločice nakon što su komponente zalemljene
+# Lemljenje komponenata na pločicu
+
+Nakon što smo isprojektovali pločicu, ista je poslata na izradu i naručene su potrebne komponente. Kada su pločica i komponente stigle, sljedeći korak je lemljenje.  
+Prikaz pločice nakon što su komponente zalemljene
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/1ac1e87a-7742-4b56-8d4c-09d59a115c66)
 
-# Testiranje pločice i potvrda da postoji odgovarajuće napajanje
+# Testiranje pločice
 
-![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/6383a002-69d5-4e8e-aa57-e8c5b1e54cb5)
+Kada je sve zalemljeno potrebno je testirati ispravnost lemova i rada pločice.  
+Prvi korak je da se provjeri da li negdje postoje kratki spojevi. To je urađeno i utvrđeno je da ne postoje. Zatim spajamo napajanje na pločicu. Napajanje je ostvareno preko postojeće joy-kit pločice, koja je povezana sa našom preko edge connector-a. Pokaže se da je sve u redu i da na odgovarajućim mjestima postoji napajanje od 3.3V kao što je i očekivano. 
+
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/6383a002-69d5-4e8e-aa57-e8c5b1e54cb5)  
+
+Zatim se može preći na testiranje rada mikrokontrolera koji predstavlja jezgro naše upravljačke pločice i samog projekta.  
+Ideja je da se napiše jednostavan program i pomoću alata PicKit3 spusti na mikrokontroler. Taj program će biti tzv. 'Hello World' program iz oblasti embedded programiranje, a to je uključivanje i isključivanje LED diode. To ćemo uraditi tako što jedan od slobodnih pinova proglasimo za digitalni pin izlazni pin i na njega postavljamo naizmjenično logičku jedinicu i logičku nulu sa određenim periodom. Na taj pin ćemo preko breadboard-a povezati jednu LED diodu. Ovaj postupak je prikazan na sljedećoj slici:  
+
+
+![led_blink_2](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/6c5470d2-6c2c-436a-9951-a7f981aef2a1)
+
+
