@@ -22,7 +22,7 @@ Izgled projektovane šeme koja odgovara zahtjevima projekta, spremne za rutiranj
 
 ![viber_image_2024-01-31_13-06-55-522](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/eea813ea-de78-49f0-b9a4-45294397bd51)
  
-## Dodavanje mikrokontrolera i osnovne šeme  
+### Dodavanje mikrokontrolera i osnovne šeme  
 U datasheet-u se može naći preporučena osnovna šema ukoliko se izabere dati mikrokontroler. Ona izgleda ovako:  
 ![minimalna_konfiguracija](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/2ea43cea-b871-41c4-8dc4-a841f1b7e362)
 
@@ -38,7 +38,7 @@ Osnovna šema data je na sljedećoj slici:
 
 
 
-## Dodavanje WiFi modula na šemu
+### Dodavanje WiFi modula na šemu
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/3edde614-ac8e-450b-8109-f3fca4b33dda)
 
@@ -74,7 +74,7 @@ Povezivanje wiFi modula WRL-17146 sa mikrokontrolerom prikazano je na sljedećoj
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/eaa860ca-3cb0-48bb-88b6-ce01e0a7a462)
 
 
-## Dodavanje bloka za programiranje na šemu
+### Dodavanje bloka za programiranje na šemu
 
 Blok za programiranje podrazumijeva postavljanje odgovarajućih konektora na šemu predviđenih za programiranje mikrokontrolera. Za programiranje ćemo koristiti alat pod nazivom PICkit3. Njegov izgled je dat na sljedećoj slici: 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/cff2bae6-0c7e-4610-a44a-b554880a33df)  
@@ -86,18 +86,18 @@ Nakon toga slijede pinovi 4 PGD i 5 PGC. To su pinovi koji koristeći ICSP proto
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/8a852b6a-6cf7-4d3c-99f1-047adb5d4f40)
 
 
-## Dodavanje bloka za napajanje na šemu
+### Dodavanje bloka za napajanje na šemu
 
 Blok za napajanje za sada nećemo projektovati, već ćemo koristiti napajanje od 3.3V koje možemo povezati preko već postojeće pločice iz joy-it kita. Za komunikaciju sa tom pločicom projektovali smo edge connector, pa u suštini napajanje dobijamo preko edge connector-a. Napajanje od 3.3V zadovoljava potrebe našeg mikrokontrolera, kao i wifi modula, te PICkit3 alata koji ćemo koristiti za programiranje. 
 
-## Dodavanje edge connectora na šemu
+### Dodavanje edge connectora na šemu
 
 Edge connector smo projektovali da bismo mogli komunicirati direktno sa već postojećom pločicom na vozilu. Više informacija o samom edge connetor može se naći na našoj wiki stranici Projektovanje otiska i footrprint-a za edge connector. Kao što smo rekli u poglavlju 4, napajanje ćemo uzimati sa postojeće pločice preko edge connector-a. To se može vidjeti sa sljedeće slike, gdje smo ažurirali šemu dodavanjame edge connector-a:  
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/68edb453-d703-4722-8a6c-9624a7d85659)
 
 Osim samog napajanja, edge connector nam je bitna za komunikaciju preko I2C protokola, kojim ćemo upravljati kretanjem vozila. Na vozilu postoje dva točka sa motorima, koji se direktno upravljaju I2C protokolom, kao što je objašnjeno na wiki stranici **Izučavanje dobijene štampane pločice**. 
 
-## Dodavanje bloka interfejsa za eksternu komunikaciju na šemu
+### Dodavanje bloka interfejsa za eksternu komunikaciju na šemu
 
 Dodavanje interfejsa za eksternu komunikaciju prikazano je na slici na slici ispod.  
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/d58d266e-553f-48d2-9d48-0aa800ff4c58)  
@@ -126,14 +126,14 @@ Da bi komunikacija bila ispravna potrebno je na svaku od linija za komunikaciju 
 
 Potrebne komponente ćemo odabrati iz kataloga sa sajta *MOUSER Electronics* koji se nalazi na sljedećem [linku](https://eu.mouser.com/).
  
-## Mikrokontroler
+### Mikrokontroler
 Odabrani mikrokontroler je PIC24FJ64GA004 iz porodice mikrokontrolera PIC24 i nalazi se na [linku](https://eu.mouser.com/ProductDetail/Microchip-Technology/PIC24FJ64GA002-I-SP?qs=V%2FyyTCAHA4ChMHX5BWhjEA%3D%3D).
 
 Izgled kućišta mikrokontolera dat je na slici ispod:
 
 ![pic24fj64ga002-iss-joXLlzIc-dqR0ADPkj](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/d8ebc625-22af-4cc2-9c6d-a03922becd5c)**
 
-## Otpornik
+### Otpornik
 
 Potrebno nam je više SMD otpornika različitih vrijednosti.
 - 3 otpornika vrijednosti 10 kOhms, na [linku](https://eu.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/2176093-5?qs=IXkKOuu5vnGmitm8Iek5Bw%3D%3D)
@@ -144,7 +144,7 @@ Prikaz otpornika na slici ispod
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/7c37341e-fdda-4763-8e9c-93e5d9589cb6)
 
-## Kondenzator
+### Kondenzator
 
 Potrebno nam je više SMD kondenzatora različitih vrijednosti i materijala.
 
@@ -156,7 +156,7 @@ Prikaz kondenzatora na slici ispod
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/d04c72e6-b692-4c87-ba94-5f9c57297311)
 
 
-## WiFi modul
+### WiFi modul
 
 Da bi uspostavili wiFi komunikaciju potrebno je na PCB pločici dodati i odgovarajući wiFi modul. Korišten je WRL-17146, koji je dostupan [linku](https://eu.mouser.com/ProductDetail/SparkFun/WRL-17146?qs=DPoM0jnrROXqYUXDsg9bzA%3D%3D)
 Njegov prikaz dat je na slici ispod.
@@ -164,7 +164,7 @@ Njegov prikaz dat je na slici ispod.
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/2d5d2ad6-affa-409d-a52a-9c67795e5996)
 
 
-## Konektori 
+### Konektori 
 12 konektora za spajanje dostupnih na [linku](https://eu.mouser.com/ProductDetail/Chip-Quik/HDR100IMP40M-G-V-TH?qs=Wj%2FVkw3K%252BMBASWNGaQOKpg%3D%3D)
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/7d31a245-0d61-40cf-a5f5-dc1ce8fea592)
