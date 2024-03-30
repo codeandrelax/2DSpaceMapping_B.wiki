@@ -21,7 +21,7 @@ Prikaz pločice nakon što su komponente zalemljene
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/1ac1e87a-7742-4b56-8d4c-09d59a115c66)
 
-# Testiranje pločice
+### Testiranje pločice
 
 Kada je sve zalemljeno potrebno je testirati ispravnost lemova i rada pločice.  
 Prvi korak je da se provjeri da li negdje postoje kratki spojevi. To je urađeno i utvrđeno je da ne postoje nikakvi problematični lemovi, kratki spojevi i slično. Zatim spajamo napajanje na pločicu. Napajanje je ostvareno preko postojeće joy-kit pločice, koja je povezana sa našom preko edge connector-a. Pokaže se da je sve u redu i da na odgovarajućim mjestima postoji napajanje od 3.3V kao što je i očekivano. 
