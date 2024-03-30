@@ -29,6 +29,8 @@ Prvi korak je da se provjeri da li negdje postoje kratki spojevi. To je urađeno
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/6383a002-69d5-4e8e-aa57-e8c5b1e54cb5)  
 
+# Testiranje mikrokontrolera
+
 Zatim se može preći na testiranje rada mikrokontrolera koji predstavlja jezgro naše upravljačke pločice i samog projekta.  
 Ideja je da se napiše jednostavan program i pomoću alata PicKit3 spusti na mikrokontroler. Taj program će biti tzv. 'Hello World' program u oblasti embedded programiranje, a to je uključivanje i isključivanje LED diode. To ćemo uraditi tako što jedan od slobodnih pinova proglasimo za digitalni pin izlazni pin i na njega postavljamo naizmjenično logičku jedinicu i logičku nulu sa određenim periodom. Na taj pin ćemo preko breadboard-a povezati jednu LED diodu. Ovaj postupak je prikazan sljedećim GIF-om:  
 
@@ -36,5 +38,19 @@ Ideja je da se napiše jednostavan program i pomoću alata PicKit3 spusti na mik
 ![led_blink_2](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/6c5470d2-6c2c-436a-9951-a7f981aef2a1)  
 
 # Testiranje IR Distance Click komponente
+
+Kao što je već rečeno u uvodnom dijelu ove wiki stranice (gdje je također dat i link ka web stranici sa više informacija o samom senzoru), ova komponenta je u suštini senzor udaljenosti i služi za uočavanje prepreka, i biće postavljena na vozilo da omogući autonomno kretanje.  
+U svrhu testiranja komponenta je povezana sa našom upravljačkom pločicom, tako da izlazni pin senzora bude spojen na jedan od slobodnih pinova mikrokontrolera, koji je konfigurisan kao ulazni analogni pin (izabran je pin 26, označen i kao RB14, odnosno AN9). U kodu je potrebno konfigurisati pin 26 kao ulazni analogni pin, te konfigurisati AD konvertor da prima podatke sa pina 26 i izvrši konverziju tog podatka u digitalni sa kojim možemo raditi u kodu. AD konvertor je potreban, jer IR Distance Click kao izlaz daje analogne vrijednosti napona proporcionalne udaljenosti prepreke u skladu sa podacima datim u datasheet-u.  
+Kada je primljen i dekodovan podatak dobijen od senzora, u kodu je postavljen neki prag, tako da ako je vrijednost sa senzora veća od tog praga LED dioda povezana na pin 25 treba da se uključi, a ako je vrijednost ispod treba da se isključi. Napon praga je izabran tako da se dioda aktivira pri pojavljivanju prepreke na 10-ak centimetara. Kao prepreka koristi se čisti bijeli papir.
+
+Povezivanje sa upravljačkom pločicom je kao na slici: 
+
+![IR_Distance](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/fb5bcef6-95e9-4471-b852-7ab4d7f32da2)
+
+A testiranje sljedećim GIF-om: 
+
+![test](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/aa8fba3b-1522-4556-9f6d-9ecf86a8d24a)
+
+
 
 
