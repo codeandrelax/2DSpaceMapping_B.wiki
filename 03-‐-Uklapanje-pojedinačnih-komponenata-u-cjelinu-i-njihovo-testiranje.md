@@ -35,6 +35,6 @@ Ideja je da se napiše jednostavan program i pomoću alata PicKit3 spusti na mik
 
 ![led_blink_2](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/6c5470d2-6c2c-436a-9951-a7f981aef2a1)  
 
-* Testiranje IR Distance Click komponente
+# Testiranje IR Distance Click komponente
 
 
