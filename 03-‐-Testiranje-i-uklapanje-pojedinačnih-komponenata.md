@@ -14,14 +14,14 @@ Pored mikrokontrolera na pločici imamo i drugu bitnu komponente, a to je **Wi-F
   > Samo vozilo kao karoserija na koju će biti pričvršćeni svi ostali djelovi.
 
 
-### Lemljenje komponenata na pločicu
+# Lemljenje komponenata na pločicu
 
 Nakon što smo isprojektovali pločicu, ista je poslata na izradu i naručene su potrebne komponente. Kada su pločica i komponente stigle, sljedeći korak je lemljenje.  
 Prikaz pločice nakon što su komponente zalemljene
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/1ac1e87a-7742-4b56-8d4c-09d59a115c66)
 
-### Testiranje pločice
+# Testiranje pločice
 
 Kada je sve zalemljeno potrebno je testirati ispravnost lemova i rada pločice.  
 Prvi korak je da se provjeri da li negdje postoje kratki spojevi. To je urađeno i utvrđeno je da ne postoje nikakvi problematični lemovi, kratki spojevi i slično. Zatim spajamo napajanje na pločicu. Napajanje je ostvareno preko postojeće joy-kit pločice, koja je povezana sa našom preko edge connector-a. Pokaže se da je sve u redu i da na odgovarajućim mjestima postoji napajanje od 3.3V kao što je i očekivano. 
@@ -29,7 +29,7 @@ Prvi korak je da se provjeri da li negdje postoje kratki spojevi. To je urađeno
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/6383a002-69d5-4e8e-aa57-e8c5b1e54cb5)  
 
-### Testiranje mikrokontrolera
+# Testiranje mikrokontrolera
 
 Zatim se može preći na testiranje rada mikrokontrolera koji predstavlja jezgro naše upravljačke pločice i samog projekta.  
 Ideja je da se napiše jednostavan program i pomoću alata PicKit3 spusti na mikrokontroler. Taj program će biti tzv. 'Hello World' program u oblasti embedded programiranje, a to je uključivanje i isključivanje LED diode. To ćemo uraditi tako što jedan od slobodnih pinova proglasimo za digitalni pin izlazni pin i na njega postavljamo naizmjenično logičku jedinicu i logičku nulu sa određenim periodom. Na taj pin ćemo preko breadboard-a povezati jednu LED diodu. Ovaj postupak je prikazan sljedećim GIF-om:  
@@ -37,7 +37,7 @@ Ideja je da se napiše jednostavan program i pomoću alata PicKit3 spusti na mik
 
 ![led_blink_2](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/6c5470d2-6c2c-436a-9951-a7f981aef2a1)  
 
-### Testiranje IR Distance Click komponente
+# Testiranje IR Distance Click komponente
 
 Kao što je već rečeno u uvodnom dijelu ove wiki stranice (gdje je također dat i link ka web stranici sa više informacija o samom senzoru), ova komponenta je u suštini senzor udaljenosti i služi za uočavanje prepreka, i biće postavljena na vozilo da omogući autonomno kretanje.  
 U svrhu testiranja komponenta je povezana sa našom upravljačkom pločicom, tako da izlazni pin senzora bude spojen na jedan od slobodnih pinova mikrokontrolera, koji je konfigurisan kao ulazni analogni pin (izabran je pin 26, označen i kao RB14, odnosno AN9). U kodu je potrebno konfigurisati pin 26 kao ulazni analogni pin, te konfigurisati AD konvertor da prima podatke sa pina 26 i izvrši konverziju tog podatka u digitalni sa kojim možemo raditi u kodu. AD konvertor je potreban, jer IR Distance Click kao izlaz daje analogne vrijednosti napona proporcionalne udaljenosti prepreke u skladu sa podacima datim u datasheet-u.  
