@@ -4,4 +4,8 @@ Prema tome potrebo je kreirati korisnički interfejs (Graphical User Interface -
 Python je logičan izbor zbog masovne upotrebe u drugim projektima slične vrste, gdje se pokazao kao dobar izbor. Osim toga posjeduje veliki broj biblioteka i modula pogodnih za rad aplikacija ove vrste. 
 
 # Simulacija rada senzora i mapiranja prostora oko vozila
-Na repozitorijumu projekta, u folderu software/2D_mapping_simulation nalaze se dva python fajla main.py i sensor.py. 
+Na repozitorijumu projekta, u folderu software/2D_mapping_simulation nalaze se dva Python fajla main.py i sensor.py, te jedna slika map1.png. Ova dva fajla čine aplikaciju koja simulira senzor tipa lidara ili pokretnog IR Distance senzora kakvog ćemo mi fizički koristiti.  
+* **sensor.py**  
+Simulacija se sastoji u tome da postoji softverska komponenta koja simulira senzor, nalazi se u fajlu sensor.py kao klasa Sensor, i on ima neke karakteristične vrijednosti kao što je trenutna pozicija, domet i mapa koja mu služi kao ulaz. Senzor onda na osnovu proslijeđene mape, kao što je **map1.png**, koja na bijeloj površini ima crnim linijama iscrtano nešto što liči na primitivni lavirint ili zidove neke prostorije, treba da vraća podatke o preprekama u zavisnosti od svoje pozicije. Vraćeni podaci su predstavljeni u vidu udaljenosti senzora od prepreke i ugla (ugao u prostoru, tj. prostor od 360 stepeni podijelimo na određeni broj pozicija u kojima se senzor može naći).
+* **main.py**
+Glavni fajl programa instancira jedan senzor i proslijedi mu parametre (domet, i mapu na osnovu koje radi). A zatim pomoću pygame Python modula kao senzor koristi miš odnoso kursor miša, kojim upravlja korisnik i na mapi u zavisnosti od pozicije kursora iscrtava sve prepreke koje se nalaze unutar izabranog dometa, sve dok korisnik ne izađe iz novootvorenog pygame prozora, pritiskom na crveno dugme x. 
