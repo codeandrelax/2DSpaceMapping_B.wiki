@@ -24,7 +24,7 @@ Prikaz pločice nakon što su komponente zalemljene
 # Testiranje pločice
 
 Kada je sve zalemljeno potrebno je testirati ispravnost lemova i rada pločice.  
-Prvi korak je da se provjeri da li negdje postoje kratki spojevi. To je urađeno i utvrđeno je da ne postoje nikakvi problematični lemovi, kratki spojevi i slično. Zatim spajamo napajanje na pločicu. Napajanje je ostvareno preko postojeće joy-kit pločice, koja je povezana sa našom preko edge connector-a. Pokaže se da je sve u redu i da na odgovarajućim mjestima postoji napajanje od 3.3V kao što je i očekivano. 
+Prvi korak je da se provjeri da li negdje postoje kratki spojevi. To je urađeno i utvrđeno je da ne postoje nikakvi problematični lemovi, kratki spojevi i slično. Zatim spajamo napajanje na pločicu. Napajanje je ostvareno preko postojeće joy-kit pločice, koja je povezana sa našom preko edge connector-a.  iPokaže se da je sve u redu i da na odgovarajućim mjestima postoji napajanje od 3.3V kao što je i očekivano. 
 
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/6383a002-69d5-4e8e-aa57-e8c5b1e54cb5)  
@@ -49,7 +49,15 @@ Povezivanje sa upravljačkom pločicom je kao na slici:
 
 A testiranje sljedećim GIF-om: 
 
-![test](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/aa8fba3b-1522-4556-9f6d-9ecf86a8d24a)
+![test](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/aa8fba3b-1522-4556-9f6d-9ecf86a8d24a)  
+
+# Testiranje Servo motora  
+
+Nakon sto smo provjerili ispravnost lemova, ispravnost rada mikrokontrolera i IR Distance Click senzora, potrebno je testirati servo motor na kojem će biti postavljen IR Distance Click senzor kako bi mapirao prostor. Koristi se model Jamara, servo motori koji su poznati po pouzdanosti, preciznosti i velikoj brzini odziva. Servo motor ima tri izvoda, od kojih je jedno napajanje, zatim uzemljenje i srednji izvod koji predstavlja upravljački signal. Ideja je da povezemo pin RB11, odnosno pin 22 mikrokontrolera sa upravljačkim signalom servo motora i da pomoću PWM-a(Pulse Width Modulation) konrolišemo ugao za koji će se motor rotirati. Frekvencija motora iznosi 50Hz, odnosno ima period od 20ms tako da bismo motor okrenuli za 90 stepeni potrebmo je da duty cycle iznosi 7.5% odnosno 1.5ms visokog logičkog nivoa, odnosno za 180 stepeni duty cycle iznosi 10% tj. 2ms, kao što je prikazano na slici ispod.
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/ebb6804f-8ea0-46d9-95df-3468d5f20d16)  
+
+Povezivanje sa upravljačkom pločicom dato je na slici:
 
 
 
