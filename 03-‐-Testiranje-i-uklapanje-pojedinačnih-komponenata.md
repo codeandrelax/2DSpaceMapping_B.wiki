@@ -57,8 +57,10 @@ Nakon sto smo provjerili ispravnost lemova, ispravnost rada mikrokontrolera i IR
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/ebb6804f-8ea0-46d9-95df-3468d5f20d16)  
 
-Povezivanje sa upravljačkom pločicom dato je na slici:
+Povezivanje sa upravljačkom pločicom dato je na slici:  
 
+![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/589195c8-d37b-42ab-89b6-5b57a8f5b230)  
 
+Prikaz rada step motora dat je ispod.  
 
-
+![boki](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/177d793a-133c-4d4b-afc7-5b635b6226c3)
