@@ -64,3 +64,30 @@ Povezivanje sa upravljačkom pločicom dato je na slici:
 Prikaz rada step motora dat je ispod.  
 
 ![boki](https://github.com/codeandrelax/2DSpaceMapping_B/assets/127748379/177d793a-133c-4d4b-afc7-5b635b6226c3)
+
+# Testiranje pokretanja točkova 
+
+Za pokretanje točkova potrebno je koristiti I2C interfejs. Ideja je sljedeća: generisati odgovarajuće I2C signale koristeći mikrokontoler na našoj upravljačkoj pločici, koja preko edge connector-a komunicira sa joy-it pločicom, a joy-it pločica onda preko svojih veza (označene na sljedećoj slici) daje DC motorima točkova odgovarajuće upravljačke napone na osnovu željeno podešavanja kretanja podešenog preko I2C konfiguracije.  
+02-05-0d8ebd80cc621673c2af846d51cb17eb1420a8aa6d2e99e359053a759be70305_1f9da008630d5a](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/87e871c9-08b3-40d7-b324-e1ccd72e8ebd)  
+
+Proučavanjem joy-it pločice, utvrdili smo način konfiguracije preko I2C-a. Konfiguracija treba da bude takva da se iskomunicira sa I2C drajverom PCA9633 [datasheet](https://www.nxp.com/docs/en/data-sheet/PCA9633.pdf), koji onda na svojim izlazima (4 izlaza) generiše PWM signale i na taj način pogoni DRV8833CRTER motor kontroler [datasheet](https://www.ti.com/lit/ds/symlink/drv8833c.pdf?ts=1712659810953).  
+ 
+![joy-it_i2c](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/fb19d04f-df1e-409c-82b4-801ce1ff4404)  
+
+Što se tiče željenog načina kretanja, ono se podešava kroz konfiguracije registara PCA9633 modula, preko I2C interfejsa, a u skladu sa vrijednostima datim u ovoj tabeli:  
+
+![tabela_kretanja](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/e58937c4-bb9c-4c01-aa5c-9f452bdaf38b)
+
+Prilikom osnovnog testiranja na mikrokontroler je spuštena kod koji pokreće vozilo tako da ide naprijed. Osim toga podešena je tzv. LEDALLCALL adresa 0xE0, kod sa detaljima i komentarima će biti dodan na git repozitorijum projekta u folderu firmware/testing/wheels_i2c. 
+
+ 
+
+
+
+
+
+
+ 
+
+
+
