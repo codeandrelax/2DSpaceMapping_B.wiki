@@ -1,0 +1,1 @@
+Integrisanje pojedinačnih komponenata, čiju ispravnost rada smo prethodno testirali, u objedinjen projekat koji zadovoljava specifikaciju projekta.
