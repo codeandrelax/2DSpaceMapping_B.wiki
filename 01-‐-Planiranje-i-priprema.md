@@ -12,6 +12,19 @@ Osnovni pinovi koji su nama od interesa su SDA i SCL pinovi I2C interfejsa. To j
 
 Osim I2C pinova na ploči imamo i neku druge pinove koje možemo iskoristiti po potrebi, kao što su pin sa 3.3V ili pin sa 5V, te GND pin. Ostali pinovi su uglavnom za eventualne senzore koji se nalaze u kitu, a koje mi nećemo koristiti. Eventualno možemo koristiti pinove za LED svjetla (Pin0, FL, FR, RL, RR), te zvučnik (SPK).
 
+## IR Distance Click
+U sklopu projektnog zadatka koristi se [IR Distance Click](https://www.mikroe.com/ir-distance-click), kompaktni modul za mjerenje udaljenosti na osnovu infracrvene svjetlosti. Modul sadrži GP2Y0A60SZOF, Sharpovu senzorsku jedinicu za mjerenje udaljenosti. Senzor može mjeriti udaljenost objekata od 10 do 150 cm, koristeći metodu triangulacije za mjerenje udaljenosti. 
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/e4844782-b025-4691-abb9-739280da41f9)
+
+IR Distance Click komunicira sa host MCU tako da šalje analogne vrijednosti preko OUT pina. Out pin dalje informacije mikrokontroleru o prisutnosti objekata i njegovoj udaljenosti, pri čemu je izlaz senzora udaljenosti obrnuto proporcionalan, što znači da kada udaljenost raste, izlaz se smanjuje. Napon napajanja ovog modula je 3.3V ili 5V. 
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_B/assets/128498621/1c026e78-45f8-4042-b465-922596672227)
+
+Na prethodnoj slici prikazan je grafik zavisnosti izlaznog napona od distance. Napon napajanja koji mi koristimo jeste 3.3V te na osnovu krive vidimo da za izlazni napon od 1.5V odgovara distanca od 15ak cm. 
+
+
+
 
 ## Planiranje projekovanja šeme
 
