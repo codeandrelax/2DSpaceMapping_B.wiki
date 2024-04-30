@@ -97,7 +97,7 @@ GIF sa demonstracijom kretanja vozila je u nastavku:
 # Testiranje Wi-Fi modula
 
 Testiranje Wi-Fi modula potrebno je obaviti prije nego što je zalemljen na pločicu.  
-Postupak testiranja je bio sljedeći. Direktnim spajanjem UART pinova modula na USB-UART konverter, a koji je sa USB strane povezan na razvojni računar, ostvarili smo serijsku komunikaciju između modula i laptopa. Za ostvarivanje serijske komunikacije na strani laptopa potreban nam je serisjki terminal, u našem slučaju koristili smo ugrađeni terminal u okviru mikroC razvojnog okruženja, ili Termite serijski terminal [link](https://www.compuphase.com/software_termite.htm).  
+Postupak testiranja je bio sljedeći. Direktnim spajanjem UART pinova modula na USB-UART konverter, a koji je sa USB strane povezan na razvojni računar (laptop), ostvarili smo serijsku komunikaciju između modula i razvojnog računara. Za ostvarivanje serijske komunikacije na strani razvojnog računara potreban nam je serisjki terminal, u našem slučaju koristili smo ugrađeni terminal u okviru mikroC razvojnog okruženja, ili Termite serijski terminal [link](https://www.compuphase.com/software_termite.htm).  
 Za ostvarivanje USB-UART komunikacije koristili smo USB UART Board proizvođača Mikroelektronika [link] (https://www.mikroe.com/usb-uart-board).  
 Direktno povezivanje Wi-Fi modula i USB UART Board-a, ostvareno je na sljedeći način: 
 
