@@ -93,16 +93,26 @@ Prilikom osnovnog testiranja na mikrokontroler je spuštena kod koji pokreće vo
 GIF sa demonstracijom kretanja vozila je u nastavku:  
 ![movinc_car](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/e704ebb4-15b8-46c4-95f6-0c5601edf885)
 
- 
 
- 
+# Testiranje Wi-Fi modula
 
-
-
-
-
-
- 
+Testiranje Wi-Fi modula potrebno je obaviti prije nego što je zalemljen na pločicu.  
+Postupak testiranja je bio sljedeći. Direktnim spajanjem UART pinova modula na USB-UART konverter, a koji je sa USB strane povezan na razvojni računar, ostvarili smo serijsku komunikaciju između modula i laptopa. Za ostvarivanje serijske komunikacije na strani laptopa potreban nam je serisjki terminal, u našem slučaju koristili smo ugrađeni terminal u okviru mikroC razvojnog okruženja, ili Termite serijski terminal [link](https://www.compuphase.com/software_termite.htm).  
+Za ostvarivanje USB-UART komunikacije koristili smo USB UART Board proizvođača Mikroelektronika [link] (https://www.mikroe.com/usb-uart-board).  
+Direktno povezivanje Wi-Fi modula i USB UART Board-a, ostvareno je na sljedeći način: 
 
 
+![wi_fi_scaled_down](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/66456b17-2bf7-4fc4-827b-796c58b4dc88)
+
+Način povezivanja bolje se vidi na sljedećoj šemi:
+
+![wi_fi__usb_uart](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/ccfddcc6-47e3-4e84-8647-b2b68527e4aa)
+
+Sa Wi-Fi modulom ESP8266 se može komunicirati koristeći AT komande. Dakle pošto smo ostvarili serijsku komunikaciju između razvojnog računara i Wi-Fi modula, možemo iz Termite terminala slati Wi-Fi modulu AT komande, na koje bi ona trebao da odgovara na određeni način u zavisnosti od poslate komande. Za testiranje smo koristili osnovnu AT komandu na koju Wi-Fi odgara sa OK, zatim AT+RST na koju se modul resetuje, te ispisuje određene log poruke. Također smo pomoću AT+CWMODE=1 komande podesili Wi-Fi modul da radi u station modu, tj. da ima mogućnost povezivanja na mreže i na kraju smo pomoću komande AT+CWLAP izlistati postojeće access point-e na koje se modul može povezati.
+
+![AT](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/0114ccbd-4d00-4d2b-a04c-e2da1c3c305f)
+![AT+RST](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/b6d70027-35bb-44de-be3b-8fb49cb40c7a)
+![AT_CWMODE](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/130ea8a4-7b75-42c2-ad1c-b1788df9e2b1)
+
+Ovim je potvrđen ispravan rad Wi-Fi modula. Sljedeći korak je da se pokuša komunicirati sa modulom preko mikrokontrolera, tj. da se na mikrokontoler spusti kod koji komunicira i konfiguriše modul preko UART protokola. 
 
