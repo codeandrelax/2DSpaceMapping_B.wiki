@@ -114,5 +114,15 @@ Sa Wi-Fi modulom ESP8266 se može komunicirati koristeći AT komande. Dakle poš
 ![AT+RST](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/b6d70027-35bb-44de-be3b-8fb49cb40c7a)
 ![AT_CWMODE](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/130ea8a4-7b75-42c2-ad1c-b1788df9e2b1)
 
-Ovim je potvrđen ispravan rad Wi-Fi modula. Sljedeći korak je da se pokuša komunicirati sa modulom preko mikrokontrolera, tj. da se na mikrokontoler spusti kod koji komunicira i konfiguriše modul preko UART protokola. 
+Ovim je potvrđen ispravan rad Wi-Fi modula. Sljedeći korak je da se pokuša komunicirati sa modulom preko mikrokontrolera, tj. da se na mikrokontoler spusti kod koji komunicira i konfiguriše modul preko UART protokola.  
+  
+Na repozitorijumu projekta na lokaciji firmware/testing/wifi_module nalazi se C fajl kojim se testira ispravan rad wifi modula. U kodu se preko dva UART modula mikrokontrolera, šalju AT komande na wifi, a zatim kada wifi odgovori, te poruke se primaju na jednom UART modulu, a prosljeđuju na drugi, a preko tog drugog UART interfejsa, povezan je razvojni računar preko USB-UART konvertora. Na razvojnom računaru se prikazuju poruke koje predstavljaju odgovaranje wifi modula na AT komande.  
+Na slikama je prikazan serijski terminal u na koji je povezan drugi UART interfejs mikrokontrolera preko kojeg se prosljeđuju odgovori wifi modula.
+
+![1](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/0688c49c-d84f-418d-9cf0-8ab57d8d3198)
+
+![2](https://github.com/codeandrelax/2DSpaceMapping_B/assets/74966262/02ac4b2c-4a4d-479b-a4bd-4e338f12d56e)
+
+
+
 
