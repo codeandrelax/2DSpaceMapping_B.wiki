@@ -1,0 +1,2 @@
+Na kraju rada na ovom projektu, kreirali smo video prezentaciju u kojoj je ukratko prezentovan kompletan tok izrade projekta.  
+Video se može pogledati na [linku](https://drive.google.com/file/d/1xvdXS6ZYV130pg54-ofie9lPqjrLHjoL/view?usp=drive_link) .
